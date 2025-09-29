@@ -1,0 +1,15 @@
+[project]
+name = "micron-ipp-bonus-calculator"
+version = "0.1.0"
+description = "Streamlit app to estimate IPP bonus payouts with optional Gemini parsing of payslips."
+authors = [{ name = "Arunaggiri Pandian Karunanidhi" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "streamlit>=1.36",
+  "python-dotenv>=1.0",
+  "google-genai>=0.5",
+]
+
+[tool.uv]
+index-url = "https://pypi.org/simple"
